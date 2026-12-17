@@ -1,0 +1,5 @@
+model,threshold,cv_recall,cv_precision,cv_pr_auc,test_accuracy,test_precision,test_recall,test_f1,test_pr_auc,test_recall_at_0_5,test_precision_at_0_5,TN,FP,FN,TP,meets_recall_target,meets_precision_target,is_best
+Baseline (all higher-performing),0.5,0.0,0.0,0.2505,0.7471,0.0,0.0,0.0,0.2529,0.0,0.0,195,0,66,0,False,False,False
+Logistic Regression,0.494,0.8023,0.4817,0.5916,0.8123,0.5876,0.8636,0.6994,0.7184,0.8636,0.5876,155,40,9,57,True,True,True
+Random Forest,0.446,0.8023,0.4965,0.5853,0.8008,0.5686,0.8788,0.6905,0.6675,0.7879,0.5843,151,44,8,58,True,True,False
+Gradient Boosting,0.234,0.8023,0.4873,0.5849,0.7969,0.5644,0.8636,0.6826,0.7288,0.5758,0.6909,151,44,9,57,True,True,False

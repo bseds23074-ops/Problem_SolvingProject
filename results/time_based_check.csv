@@ -1,0 +1,5 @@
+model,time_test_accuracy,time_test_precision,time_test_recall,time_test_f1,time_test_pr_auc
+Baseline (all higher-performing),0.7486,0.0,0.0,0.0,0.2514
+Logistic Regression,0.7714,0.5278,0.8636,0.6552,0.6908
+Random Forest,0.7743,0.5338,0.8068,0.6425,0.6827
+Gradient Boosting,0.7914,0.5591,0.8068,0.6605,0.6802

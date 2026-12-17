@@ -1,0 +1,359 @@
+school_id,school_name,predict_year,prev_pass_pct,prev_pct_A_plus_A,prev_appeared,prev_rank_pct,prev_low,hist_mean_pass,trend,n_prior_years,enrollment,teachers_in_place,teacher_vacancies,student_teacher_ratio,vacancy_rate,gender,tehsil
+LHR-0002,"Govt. Girls Higher Secondary School, Singhpura, Lahore",2020,74.6,23.97,559,46.229050279329606,0,78.99249999999999,-14.39,4,2542,100,11,25.4,9.9,Girls,Lahore Cantt
+LHR-0003,Govt. Girls High School Shalimar Town Lahore,2020,87.12,40.0,520,85.19553072625699,0,86.095,-1.6599999999999966,4,2234,57,2,39.2,3.4,Girls,Lahore Cantt
+LHR-0004,"Govt. Girls High School, Shad Bagh, Lahore",2020,75.0,25.89,448,47.76536312849162,0,80.018,-9.030000000000001,5,1808,43,3,42.0,6.5,Girls,Lahore Cantt
+LHR-0005,"Govt. Girls Higher Secondary School, Awan Town, Lahore",2020,81.8,36.85,445,66.75977653631286,0,85.27,-4.8700000000000045,4,1549,84,4,18.4,4.5,Girls,Lahore City
+LHR-0007,"Govt. Central Model School, Samanabad, Lahore",2020,76.1,24.59,431,50.83798882681564,0,75.014,1.6400000000000006,5,2124,53,0,40.1,0.0,Boys,Lahore Cantt
+LHR-0009,"Govt. Girls High School, Rangers Colony Lahore Cantt",2020,90.55,29.23,455,92.17877094972067,0,91.662,-5.689999999999998,5,1653,47,4,35.2,7.8,Girls,Lahore Cantt
+LHR-0010,"Govt. Islah-E-Moashra High School, Shadbagh, Lahore",2020,80.57,22.05,458,63.687150837988824,0,79.815,-1.9100000000000108,4,2019,57,7,35.4,10.9,Boys,Lahore Cantt
+LHR-0011,"Govt. Girls Higher Secondary School, Samanabad, Lahore",2020,90.69,40.69,290,92.45810055865921,0,89.244,2.3299999999999983,5,1371,35,0,39.2,0.0,Girls,Lahore Cantt
+LHR-0012,"Govt. Model Girls High School, Model Town, Lahore",2020,96.34,46.86,382,97.76536312849163,0,89.994,1.9000000000000057,5,1866,51,5,36.6,8.9,Girls,Lahore Cantt
+LHR-0013,"Govt. Pilot Secondary School, Wahdat Colony, Lahore",2020,69.39,28.86,343,31.70391061452514,0,71.574,-2.3299999999999983,5,1141,28,0,40.8,0.0,Boys,Lahore Cantt
+LHR-0014,"Govt. High School, Baghbanpura, Lahore",2020,72.99,19.95,411,41.899441340782126,0,75.138,-8.280000000000001,5,1502,31,5,48.5,13.9,Boys,Lahore Cantt
+LHR-0016,"Govt. Pilot Secondary School For Girls, Wahdat Colony, Lahore.",2020,85.71,43.24,259,80.3072625698324,0,86.142,-1.0200000000000102,5,1210,45,2,26.9,4.3,Girls,Lahore Cantt
+LHR-0017,"Govt. Girls High School Wassanpura Scheme No. 2, Lahore",2020,85.15,35.98,478,77.93296089385476,0,86.646,-5.819999999999993,5,2314,64,6,36.2,8.6,Girls,Lahore City
+LHR-0019,Govt. Girls High School Tajpura Schame Lahore,2020,84.79,28.48,309,76.81564245810057,0,84.89,-5.909999999999997,5,1282,30,0,42.7,0.0,Girls,Lahore Cantt
+LHR-0020,"Govt. Islamia High School, Multan Road, Lahore",2020,64.49,14.95,321,19.273743016759777,1,70.402,-9.52000000000001,5,1219,30,0,40.6,0.0,Boys,Lahore City
+LHR-0021,"City Distt. Govt. Girls High School, Kot Khawaja Saeed, Lahore",2020,78.59,31.67,341,57.262569832402235,0,83.738,-5.539999999999992,5,1699,55,4,30.9,6.8,Girls,Lahore Cantt
+LHR-0022,"Govt. Higher Secondary School For Boys, Jallomore (Lahore)",2020,70.37,15.82,297,34.21787709497207,0,69.922,3.3400000000000034,5,1221,34,4,35.9,10.5,Boys,Lahore Cantt
+LHR-0025,"Govt. Kinnaird High School For Girls, Empress Road, Lahore",2020,97.26,49.39,328,98.04469273743017,0,96.954,-1.509999999999991,5,1105,38,5,29.1,11.6,Girls,Lahore Cantt
+LHR-0027,"Govt. Girls High School, Walton Road, Lahore Cantt",2020,71.76,17.35,340,38.26815642458101,0,76.136,-1.9699999999999989,5,1255,35,5,35.9,12.5,Girls,Lahore Cantt
+LHR-0028,"Govt. Pak Standard Girls High School, Shad Bagh, Lahore",2020,80.99,35.36,263,64.80446927374301,0,85.076,-4.390000000000001,5,919,25,1,36.8,3.8,Girls,Lahore Cantt
+LHR-0029,"Govt. Girls High School Sodiwal Quarters Multan Road, Lahore",2020,85.82,37.82,275,81.00558659217877,0,87.284,-1.6800000000000068,5,942,27,4,34.9,12.9,Girls,Lahore City
+LHR-0030,"Govt. Girls High School, Ghaziabad, Lahore",2020,73.65,21.62,296,43.296089385474865,0,83.994,-13.25,5,1387,37,2,37.5,5.1,Girls,Lahore Cantt
+LHR-0032,"Govt. Higher Secondary School For Girls, Dev Samaj Road, Lahore",2020,83.0,34.78,253,70.6703910614525,0,81.502,-7.109999999999999,5,1134,36,4,31.5,10.0,Girls,Lahore City
+LHR-0033,"Govt. Girls High School, Jallo More, Lahore Cantt",2020,81.51,19.33,238,66.4804469273743,0,83.578,1.0900000000000034,5,935,31,3,30.2,8.8,Girls,Lahore Cantt
+LHR-0034,"Govt. Muhammadia Girls High School, Data Nagar Badami Bagh, Lahore",2020,85.0,27.92,240,77.37430167597765,0,85.52799999999999,-0.8100000000000023,5,1155,45,5,25.7,10.0,Girls,Lahore City
+LHR-0035,"Govt. High School, Shahdara, Lahore",2020,66.02,23.05,256,22.067039106145252,1,73.668,-5.8700000000000045,5,1150,26,5,44.2,16.1,Boys,Lahore City
+LHR-0036,"Govt. Girls High School Gulshan E Ravi, Lahore",2020,90.09,29.74,232,91.20111731843575,0,86.616,1.2000000000000028,5,1029,26,3,39.6,10.3,Girls,Lahore City
+LHR-0037,"Govt. Central Model Girls High School, Gulberg Iii, Lahore",2020,81.94,27.75,227,67.0391061452514,0,84.53200000000001,-4.010000000000005,5,1067,32,4,33.3,11.1,Girls,Lahore Cantt
+LHR-0038,"Govt. Girls High School, Township Lahore",2020,88.02,38.25,217,88.54748603351955,0,85.842,3.5,5,1099,41,4,26.8,8.9,Girls,Lahore City
+LHR-0039,"Govt. Islamia High School, Misri Shah, Lahore",2020,87.93,25.86,174,87.98882681564247,0,74.208,7.5,5,809,25,2,32.4,7.4,Boys,Lahore Cantt
+LHR-0041,"Govt. Model High School, Model Town, Lahore",2020,84.15,33.74,246,74.86033519553072,0,75.428,11.100000000000009,5,983,21,3,46.8,12.5,Boys,Lahore Cantt
+LHR-0042,"Govt. Millat Girls High School, Moghalpura, Lahore",2020,85.31,35.55,211,78.77094972067039,0,86.228,-4.3999999999999915,5,940,25,2,37.6,7.4,Girls,Lahore Cantt
+LHR-0043,"Govt. High School, Karim Block, Allama Iqbal Town, Lahore",2020,76.67,27.92,240,52.23463687150838,0,73.86800000000001,8.11,5,1104,30,2,36.8,6.2,Boys,Lahore Cantt
+LHR-0044,"City Distt. Govt. Girls High School, Sanda Kalan, Lahore",2020,74.6,23.02,252,46.229050279329606,0,77.46799999999999,-6.840000000000003,5,925,26,1,35.6,3.7,Girls,Lahore City
+LHR-0045,"Govt. Saeeda Islamia Girls High School Wasan Pura Scheme No. 2, Lahore",2020,83.66,31.19,202,73.46368715083798,0,84.892,-5.530000000000001,5,706,20,1,35.3,4.8,Girls,Lahore City
+LHR-0046,"City Distt. Govt. Boys High School, Factory Area Shahdara, Lahore",2020,73.49,26.1,249,43.01675977653631,0,73.774,0.6599999999999966,5,943,24,0,39.3,0.0,Boys,Lahore City
+LHR-0047,"Govt. Girls Higher Secondary School, Barki (Lahore)",2020,84.24,20.2,203,75.41899441340783,0,77.702,-6.63000000000001,5,937,24,1,39.0,4.0,Girls,Lahore Cantt
+LHR-0048,"Govt. High School, Kahna Nau District Lahore",2020,69.35,20.69,261,31.28491620111732,0,71.102,1.789999999999992,5,1025,27,3,38.0,10.0,Boys,Lahore Cantt
+LHR-0049,"Govt. Model Girls High School, Gulshan-E-Ravi, Lahore",2020,79.28,27.03,222,59.217877094972074,0,86.446,-12.0,5,906,24,0,37.8,0.0,Girls,Lahore City
+LHR-0051,"Govt.Victoria Girls H/S/School, I/S More Gate, Lahore",2020,80.25,23.11,238,62.150837988826815,0,83.452,-4.189999999999998,5,1110,32,6,34.7,15.8,Girls,Lahore City
+LHR-0052,"Govt. Girls Higher Secondary School, Ravi Road, Lahore",2020,75.0,24.58,236,47.76536312849162,0,73.796,3.3499999999999943,5,989,26,0,38.0,0.0,Girls,Lahore City
+LHR-0053,Govt. High School For Boys Taj Pura Scheme Lahore Cantt,2020,72.05,22.77,347,38.8268156424581,0,74.72,-7.269999999999996,5,1274,45,8,28.3,15.1,Boys,Lahore Cantt
+LHR-0054,"Govt. Yasmin Islamia Girls High School, Lal Pul Mughalpura, Lahore",2020,85.65,33.49,209,79.60893854748603,0,82.45,3.219999999999999,5,1010,32,3,31.6,8.6,Girls,Lahore Cantt
+LHR-0057,"Govt. M.P.E. High School, Shahdara, Lahore",2020,71.0,24.16,269,37.011173184357546,0,77.404,-8.549999999999997,5,917,24,4,38.2,14.3,Boys,Lahore City
+LHR-0058,"City District Government Junior Model Girls High School Kot Lakhpat, Lahore",2020,69.23,19.23,208,30.8659217877095,0,72.67999999999999,-12.409999999999997,5,707,15,1,47.1,6.2,Girls,Lahore City
+LHR-0059,"Govt. Muslim Model High School, Urdu Bazar, Lahore",2020,58.99,13.67,139,13.128491620111731,1,58.672000000000004,-8.369999999999997,5,617,19,5,32.5,20.8,Boys,Lahore City
+LHR-0060,"City Distt. Govt. High School For Boys, Harbanspura, Lahore",2020,74.47,21.28,188,45.81005586592179,0,76.292,-3.5900000000000034,5,819,16,1,51.2,5.9,Boys,Lahore Cantt
+LHR-0061,"Govt. Chiragh Girls High School, Baghbanpura, Lahore",2020,79.66,31.36,118,60.19553072625698,0,83.97200000000001,-9.299999999999997,5,617,28,4,22.0,12.5,Girls,Lahore Cantt
+LHR-0062,"Govt. Girls High School, Green Town Lahore",2020,86.43,25.13,199,82.68156424581005,0,87.19800000000001,-4.3999999999999915,5,783,24,6,32.6,20.0,Girls,Lahore City
+LHR-0063,"Govt. Lady Maclagan Girls High School, Lodge Road, Lahore",2020,79.78,32.58,178,60.893854748603346,0,78.2,-1.3299999999999983,5,674,19,1,35.5,5.0,Girls,Lahore City
+LHR-0064,"City Distt. Govt. Girls High School, Momenpura Block No.1 Karim Park, Lahore",2020,87.82,27.41,197,87.43016759776536,0,87.022,-3.5800000000000125,5,716,19,3,37.7,13.6,Girls,Lahore City
+LHR-0065,"Govt. Model Girls High School, Qalandarpura, Near Harbance Pura, Lahore",2020,84.3,29.65,172,75.83798882681563,0,89.416,-9.450000000000003,5,581,14,1,41.5,6.7,Girls,Lahore Cantt
+LHR-0066,"Govt. Practicing Girls High School, Sadiq Chowk, Town Ship, Lahore",2020,90.87,33.79,219,93.01675977653632,0,89.84400000000001,-4.049999999999997,5,756,19,5,39.8,20.8,Girls,Lahore Cantt
+LHR-0067,"Govt. High School, Chauburji Gardens, Lahore",2020,68.18,18.94,132,28.49162011173184,0,76.228,-6.139999999999986,5,463,12,1,38.6,7.7,Boys,Lahore City
+LHR-0069,"Govt. Muslim High School No.2, Civil Lines, Lahore",2020,66.92,18.05,133,24.581005586592177,1,76.856,-16.539999999999992,5,693,15,1,46.2,6.2,Boys,Lahore City
+LHR-0070,"Govt. A.V. Girls High School, Batapur (Lahore)",2020,83.81,23.33,210,74.02234636871509,0,80.72200000000001,-0.45000000000000284,5,984,29,2,33.9,6.5,Girls,Lahore Cantt
+LHR-0071,"Govt. Girls High School Salamat Pura, Lahore",2020,78.18,32.73,220,55.865921787709496,0,76.464,-7.529999999999987,5,812,33,2,24.6,5.7,Girls,Lahore Cantt
+LHR-0072,"Govt. High School, Manga (Lahore)",2020,56.96,9.39,309,9.217877094972067,1,55.08,-11.029999999999994,5,1089,37,4,29.4,9.8,Boys,Lahore City
+LHR-0073,"Govt. Sh.Sardar Muhammad Girls H/S/School, Allama Iqbal Road, Lahore",2020,81.02,23.36,137,65.08379888268156,0,82.414,-10.230000000000004,5,472,18,2,26.2,10.0,Girls,Lahore Cantt
+LHR-0074,"Govt. Girls High School, Mandi Raiwind (Lahore)",2020,83.45,28.62,290,72.62569832402235,0,79.58399999999999,3.3100000000000023,5,1443,34,6,42.4,15.0,Girls,Lahore City
+LHR-0075,"Govt. Milli Darul Itfal Girls High School, Rajgarh, Lahore",2020,78.76,34.51,113,57.54189944134078,0,84.866,-13.709999999999994,5,467,13,0,35.9,0.0,Girls,Lahore City
+LHR-0076,"Govt. High School, Shadbagh, Lahore",2020,66.67,15.3,183,23.60335195530726,1,73.176,-12.010000000000005,5,862,19,3,45.4,13.6,Boys,Lahore Cantt
+LHR-0077,"City Distt. Govt. Girls High School, Qila Lachman Singh, Lahore",2020,76.15,26.61,109,51.39664804469274,0,78.3,-2.530000000000001,5,434,15,1,28.9,6.2,Girls,Lahore City
+LHR-0078,"Govt. Girls High School, Kacha Ferozpur Road, Near Los Stop, Lahore",2020,80.46,44.25,174,63.128491620111724,0,86.33,-6.720000000000013,5,721,21,2,34.3,8.7,Girls,Lahore Cantt
+LHR-0080,"City Distt. Govt. Girls High School, Stara Colony No.2 Chungi Amer Sadhu, Lahore",2020,83.42,35.23,193,72.3463687150838,0,86.564,-9.11,5,691,22,1,31.4,4.3,Girls,Lahore Cantt
+LHR-0083,"Govt. Islamia Girls High School, Lahore Cantt",2020,86.54,23.08,156,83.5195530726257,0,79.012,10.290000000000006,5,519,17,3,30.5,15.0,Girls,Lahore Cantt
+LHR-0084,"City District Govt. Boys High School, New Wasanpura Scheme No. 2 Lahore",2020,66.21,16.44,219,22.3463687150838,1,67.928,-1.8000000000000114,5,715,21,4,34.0,16.0,Boys,Lahore Cantt
+LHR-0085,"Govt. Islamia High School, Lahore Cantt",2020,75.12,20.57,209,48.60335195530726,0,70.64,1.4100000000000108,5,1010,32,0,31.6,0.0,Boys,Lahore Cantt
+LHR-0086,"Govt. High School, Multan Road Chung, Lahore",2020,75.91,26.36,220,50.0,0,72.478,7.159999999999997,5,783,20,1,39.2,4.8,Boys,Lahore City
+LHR-0087,"Govt. Watan Islamia High School, Brandrath Road, Lahore",2020,70.44,11.32,159,34.63687150837989,0,71.556,1.9899999999999949,5,575,15,1,38.3,6.2,Boys,Lahore City
+LHR-0088,"Govt. High School, Walton, Lahore Cantt",2020,76.59,20.74,299,51.955307262569825,0,82.398,-4.22999999999999,5,1437,34,2,42.3,5.6,Boys,Lahore Cantt
+LHR-0089,"Govt. Girls High School Sultan Ahmad Road, Ichhra Lahore",2020,84.81,38.61,158,77.09497206703911,0,83.968,-5.319999999999993,5,521,14,4,37.2,22.2,Girls,Lahore Cantt
+LHR-0090,"City Distt. Govt. Girls High School, Sheesh Mahal Bilal Gunj, Lahore",2020,84.03,31.09,119,74.58100558659217,0,82.688,1.1700000000000017,5,607,15,4,40.5,21.1,Girls,Lahore City
+LHR-0091,"Govt.Model Girls High School, Samanabad, Lahore",2020,83.94,36.79,193,74.30167597765363,0,80.51599999999999,0.9299999999999926,5,931,23,0,40.5,0.0,Girls,Lahore Cantt
+LHR-0092,"Govt. Girls High School, Chauburji Gardens, Lahore",2020,86.42,40.74,81,82.40223463687151,0,80.45,10.86,5,340,10,3,34.0,23.1,Girls,Lahore City
+LHR-0094,"Govt. High School, Mozang, Lahore",2020,49.04,14.42,104,4.4692737430167595,1,61.022000000000006,-9.509999999999998,5,519,14,0,37.1,0.0,Boys,Lahore City
+LHR-0096,"City Distt. Govt. Girls High School, Qanchi Amer Sadhu, Lahore",2020,90.73,38.41,151,92.73743016759776,0,94.10400000000001,-4.390000000000001,5,664,30,1,22.1,3.2,Girls,Lahore Cantt
+LHR-0097,"Govt. Girls High School, Chuna Mandi, Lahore",2020,80.56,12.5,72,63.40782122905028,0,78.688,-5.1499999999999915,5,303,13,1,23.3,7.1,Girls,Lahore City
+LHR-0098,"Govt. Gulberg High School, Lahore Cantt",2020,69.64,14.29,112,32.402234636871505,0,74.06,-6.170000000000002,5,458,14,1,32.7,6.7,Boys,Lahore Cantt
+LHR-0099,"Govt. High School, Lidher (Lahore)",2020,64.79,14.08,213,20.949720670391063,1,70.26599999999999,-3.089999999999989,5,1071,25,5,42.8,16.7,Boys,Lahore Cantt
+LHR-0100,"Govt. High School, Attoke Awan (Lahore)",2020,75.46,15.34,163,48.882681564245814,0,71.554,3.6999999999999886,5,836,26,0,32.2,0.0,Boys,Lahore Cantt
+LHR-0101,"Govt. N.D. Islamia High School, Ichhra, Lahore",2020,72.19,27.22,169,39.385474860335194,0,75.49600000000001,6.069999999999993,5,618,17,3,36.4,15.0,Boys,Lahore Cantt
+LHR-0102,"Govt. Madrasa Tul Binat High School, Misri Shah, Lahore",2020,88.6,37.72,114,89.10614525139665,0,89.136,-9.530000000000001,5,625,14,4,44.6,22.2,Girls,Lahore Cantt
+LHR-0103,"Govt. Millat High School, Moghalpura, Lahore",2020,85.71,36.51,126,80.3072625698324,0,85.514,-6.430000000000007,5,528,15,1,35.2,6.2,Boys,Lahore Cantt
+LHR-0105,"Govt. High School Chammra Mandi, Lahore.",2020,87.23,29.79,188,85.47486033519553,0,82.954,1.1700000000000017,5,792,24,2,33.0,7.7,Boys,Lahore Cantt
+LHR-0106,"Govt. Arif High School, Mustafa Abad, Lahore",2020,63.92,11.34,97,18.435754189944134,1,69.918,-17.03,5,416,11,1,37.8,8.3,Boys,Lahore Cantt
+LHR-0109,"City Distt. Govt. Boys High School, Rehman Pura, Lahore",2020,76.58,21.62,111,51.675977653631286,0,77.196,6.579999999999998,5,474,11,2,43.1,15.4,Boys,Lahore Cantt
+LHR-0110,"City Distt. Govt. Boys High School, Sandha Kalan, Lahore",2020,67.33,22.0,150,25.41899441340782,0,73.03999999999999,-0.8299999999999983,5,769,30,2,25.6,6.2,Boys,Lahore City
+LHR-0111,"Govt. Pak Model Girls High School, Sultanpura, Lahore",2020,83.11,27.7,148,70.94972067039106,0,82.304,6.420000000000002,5,636,16,3,39.8,15.8,Girls,Lahore Cantt
+LHR-0112,City District Government High School Gulshan Park Mughalpura Lahore,2020,70.2,22.52,151,33.798882681564244,0,77.686,-8.539999999999992,5,612,15,3,40.8,16.7,Girls,Lahore Cantt
+LHR-0113,Govt. Girls High School Suter Mill G.T Road District Lahore,2020,89.35,33.14,169,89.94413407821229,0,84.716,-1.6099999999999994,5,655,26,1,25.2,3.7,Girls,Lahore Cantt
+LHR-0114,"Govt. Tanveer Islamia Girls High School, Mustafa Abad, Lahore",2020,87.39,32.77,119,86.03351955307262,0,90.8,-1.9899999999999949,5,611,27,0,22.6,0.0,Girls,Lahore Cantt
+LHR-0115,"Govt. Girls High School, Manga Mandi (Lahore)",2020,82.74,22.62,168,68.99441340782123,0,81.934,2.739999999999995,5,755,21,1,36.0,4.5,Girls,Lahore City
+LHR-0116,City District Govt. Girls High School Jia Musa Lahore,2020,89.88,38.1,168,90.22346368715084,0,87.112,-2.710000000000008,5,549,17,2,32.3,10.5,Girls,Lahore City
+LHR-0117,"City Distt. Govt. Boys High School, Gunj Mughalpura, Lahore",2020,69.05,15.08,126,30.16759776536313,0,73.24600000000001,-15.420000000000002,5,575,14,0,41.1,0.0,Boys,Lahore Cantt
+LHR-0118,"Govt. Girls High School, Raiwind Pind (Lahore)",2020,81.08,25.23,111,65.78212290502793,0,83.128,-9.829999999999998,5,591,16,2,36.9,11.1,Girls,Lahore City
+LHR-0119,"Govt. High School For Boys, New Krole, Shalimar Town, Lahore",2020,67.63,15.61,173,26.536312849162012,0,77.97200000000001,0.9599999999999937,5,770,15,0,51.3,0.0,Boys,Lahore Cantt
+LHR-0122,"City Distt. Govt.Boys High School, Gujar Colony Jorapul, Lahore Cantt.",2020,64.67,14.0,150,20.11173184357542,1,70.276,1.6499999999999986,5,580,15,1,38.7,6.2,Boys,Lahore Cantt
+LHR-0123,"City Distt. Govt. Boys High School, Qila Lachman Singh, Lahore",2020,73.38,16.23,154,42.737430167597765,0,73.8,-4.63000000000001,5,738,18,0,41.0,0.0,Boys,Lahore City
+LHR-0124,"City Distt. Govt. Boys High School, Township, Lahore",2020,70.79,28.09,89,35.47486033519553,0,76.372,-9.97999999999999,5,499,10,1,49.9,9.1,Boys,Lahore Cantt
+LHR-0125,"City Distt. Govt. Boys High School, Kot Khawaja Saeed, Lahore",2020,70.54,20.93,129,35.19553072625698,0,76.006,-14.879999999999995,5,635,13,2,48.8,13.3,Boys,Lahore Cantt
+LHR-0128,Govt. Girls High School Niaz Baig Lahore,2020,87.72,21.05,114,86.87150837988827,0,85.346,10.549999999999997,5,590,26,1,22.7,3.7,Girls,Lahore City
+LHR-0129,"Govt. High School, Awan Town, Multan Road, Lahore",2020,60.43,16.04,187,13.966480446927374,1,62.486000000000004,-2.759999999999998,5,643,19,2,33.8,9.5,Boys,Lahore City
+LHR-0130,"Govt. Girls High School, Ali Raza Abad (Lahore)",2020,87.78,26.67,90,87.15083798882681,0,86.926,-4.609999999999999,5,483,18,0,26.8,0.0,Girls,Lahore Cantt
+LHR-0131,"Govt. High School, Minhala Kalan (Lahore)",2020,50.79,3.97,126,4.748603351955307,1,61.586,-24.750000000000007,5,433,11,2,39.4,15.4,Boys,Lahore Cantt
+LHR-0132,Govt. Girls High School Jallo Station Lahore Cantt,2020,84.54,18.56,97,76.25698324022346,0,79.526,-5.269999999999996,5,436,20,3,21.8,13.0,Girls,Lahore Cantt
+LHR-0133,Govt. Girls High School Sher Shah Colony Raiwind Road Lahroe,2020,81.05,33.33,153,65.36312849162012,0,86.65799999999999,-8.469999999999999,5,821,21,4,39.1,16.0,Girls,Lahore City
+LHR-0134,"Govt. Girls High School Nain Sukh Shahdara, Lahroe",2020,81.08,22.97,148,65.78212290502793,0,85.41,-3.1700000000000017,5,840,26,3,32.3,10.3,Girls,Lahore City
+LHR-0135,"Govt. Girls High School, Chamra Mandi Faiz Bagh, Lahore",2020,82.42,28.57,91,68.71508379888269,0,85.908,-3.819999999999993,5,392,18,1,21.8,5.3,Girls,Lahore Cantt
+LHR-0136,"Govt. Fatima Girls High School, 2-Fane Road, Mozang, Lahore",2020,85.26,22.11,95,78.49162011173185,0,85.92,-4.6299999999999955,5,439,18,3,24.4,14.3,Girls,Lahore City
+LHR-0137,"Govt. Muslim Girls High School, Baghbanpura, Lahore",2020,77.38,16.67,84,53.770949720670394,0,82.37,-8.700000000000003,5,442,12,1,36.8,7.7,Girls,Lahore Cantt
+LHR-0138,"City District Govt. Girls High School Harbanspura, Lahore",2020,85.61,34.53,139,79.3296089385475,0,84.414,-0.3100000000000023,5,606,15,1,40.4,6.2,Girls,Lahore Cantt
+LHR-0139,"Govt. Girls High School, Shahpur Kanjra (Lahore)",2020,83.49,22.02,109,72.90502793296089,0,82.97200000000001,2.049999999999997,5,395,8,1,49.4,11.1,Girls,Lahore City
+LHR-0140,"Govt. St.Annis High School For Girls, Samanabad, Lahore",2020,83.12,27.27,77,71.22905027932961,0,79.17,-4.679999999999993,5,426,8,0,53.2,0.0,Girls,Lahore Cantt
+LHR-0141,"Govt. Girls High School, Khark, Multan Road, Lahore",2020,73.12,25.81,93,42.17877094972067,0,79.384,-12.780000000000001,5,486,13,0,37.4,0.0,Girls,Lahore City
+LHR-0142,"Govt. Muslim High School, Lahore Cantt",2020,69.17,18.05,133,30.446927374301673,0,75.10600000000001,-7.700000000000003,5,494,16,0,30.9,0.0,Boys,Lahore Cantt
+LHR-0143,Govt. Girls High School Gopal Nagar Lahore,2020,78.95,22.81,114,58.240223463687144,0,81.27799999999999,-3.289999999999992,5,454,24,2,18.9,7.7,Girls,Lahore Cantt
+LHR-0144,Govt. Girls High School Aarian Raiwind Road Lahroe,2020,77.78,17.17,99,55.167597765363126,0,83.104,-6.599999999999994,5,359,10,3,35.9,23.1,Girls,Lahore City
+LHR-0145,"Govt. High School For Girls, Sanat Nagar, Lahore",2020,89.02,24.39,82,89.3854748603352,0,78.224,4.5,5,376,13,0,28.9,0.0,Girls,Lahore City
+LHR-0146,Govt. Public Model High School Nain Sukh Lahore,2020,57.84,10.78,102,11.1731843575419,1,70.074,-15.549999999999997,5,407,11,1,37.0,8.3,Boys,Lahore City
+LHR-0147,"Govt. Saleem Model High School, Lower Mall, Lahore",2020,45.88,8.24,85,2.5139664804469275,1,59.446000000000005,-18.669999999999995,5,436,12,0,36.3,0.0,Boys,Lahore City
+LHR-0148,"City Distt. Govt. Girls High School, Takia Lehri Shah Ichhra, Lahore",2020,72.46,31.88,69,40.502793296089386,0,80.704,-9.02000000000001,5,266,9,4,29.6,30.8,Girls,Lahore Cantt
+LHR-0149,"Govt. High School Green Town, Lahore",2020,75.74,31.62,136,49.44134078212291,0,71.01599999999999,6.079999999999998,5,607,12,0,50.6,0.0,Boys,Lahore Cantt
+LHR-0150,"City Distt. Govt. Junior Model Girls H/School, Multan Road, Lahore",2020,85.92,47.89,71,81.28491620111731,0,85.454,1.2000000000000028,5,371,11,0,33.7,0.0,Girls,Lahore City
+LHR-0151,"Govt. Model Girls High School, Mozang, Lahore",2020,82.93,26.83,82,69.83240223463687,0,84.364,-1.8899999999999864,5,292,9,0,32.4,0.0,Girls,Lahore City
+LHR-0152,"Govt. Islamia High School, Sheranwala Gate, Lahore",2020,87.06,25.88,85,84.91620111731844,0,79.08,7.240000000000009,5,386,14,3,27.6,17.6,Boys,Lahore City
+LHR-0153,"Govt. Model Girls High School, Gunj Moghalpura, Lahore",2020,63.16,17.89,95,17.59776536312849,1,73.258,-14.340000000000003,5,423,20,0,21.2,0.0,Girls,Lahore Cantt
+LHR-0154,"Govt. Islamia High School, Moghalpura, Lahore",2020,64.71,18.63,102,20.53072625698324,1,68.03399999999999,-4.680000000000007,5,456,12,1,38.0,7.7,Boys,Lahore Cantt
+LHR-0155,"Govt. Girls High School, Block C, Sabzazar Scheem, Lahore City",2020,79.31,28.08,203,59.49720670391061,0,76.29400000000001,-5.170000000000002,5,997,30,0,33.2,0.0,Girls,Lahore City
+LHR-0156,"Govt. Muslim League High School, Empress Road, Lahore",2020,72.86,17.14,70,41.340782122905026,0,74.30799999999999,-6.689999999999998,5,316,6,0,52.7,0.0,Boys,Lahore Cantt
+LHR-0158,"Govt. Islamia High School, Khazana Gate, Lahore",2020,83.33,27.78,72,71.7877094972067,0,68.75399999999999,18.89,5,267,6,0,44.5,0.0,Boys,Lahore City
+LHR-0159,Govt. Girls High School Custom Colony Walton Lahore Cantt,2020,93.0,33.0,100,95.53072625698324,0,84.724,5.049999999999997,5,558,20,2,27.9,9.1,Girls,Lahore Cantt
+LHR-0160,"Govt. High School Bandianwala Chungi Amer Sadhu, Lahore",2020,67.91,14.18,134,27.6536312849162,0,70.026,-10.090000000000003,5,686,22,4,31.2,15.4,Boys,Lahore Cantt
+LHR-0161,"Govt. Girls High School Hadiara, Lahore Cantt.",2020,78.26,22.83,92,56.424581005586596,0,79.836,-12.89,5,342,13,0,26.3,0.0,Girls,Lahore Cantt
+LHR-0162,"Govt. Shaheen Girls High School, Fazal Pura Kot Khawaja Saeed, Lahore",2020,79.57,19.35,93,59.77653631284916,0,77.994,-1.8300000000000125,5,427,16,5,26.7,23.8,Girls,Lahore City
+LHR-0163,"Govt. High School, Shahpur Kanjra, Lahore",2020,50.83,10.0,120,5.027932960893855,1,61.364,-0.4299999999999997,5,652,13,0,50.2,0.0,Boys,Lahore City
+LHR-0164,"Govt. High School Sher Shah Colony, Lahore",2020,66.43,19.29,140,22.62569832402235,1,75.624,-10.189999999999998,5,527,15,0,35.1,0.0,Boys,Lahore City
+LHR-0166,"City Distt. Govt.Girls High School, Kotlypir Abdul Rehman, Lahore",2020,90.91,36.36,110,93.57541899441341,0,86.326,3.75,5,526,19,0,27.7,0.0,Girls,Lahore Cantt
+LHR-0167,"City Distt. Govt. Girls H/School Gulberg A.Iii Kabutarpura, Lahore.",2020,71.0,18.0,100,37.011173184357546,0,79.062,-13.879999999999995,5,345,9,4,38.3,30.8,Girls,Lahore Cantt
+LHR-0168,"Govt. Girls High School, Minhala Kalen Lahore",2020,76.92,8.46,130,53.072625698324025,0,74.654,-7.429999999999993,5,642,17,4,37.8,19.0,Girls,Lahore Cantt
+LHR-0171,"City Distt. Govt. Boys High School, Begam Kot Shahdara, Lahore",2020,71.58,14.74,95,37.988826815642454,0,72.74,-2.930000000000007,5,399,11,1,36.3,8.3,Boys,Lahore City
+LHR-0172,"Govt. Dar-Ul-Furqan High School Begumpura, Lahore",2020,57.14,12.7,126,9.916201117318437,1,71.25399999999999,-25.97,5,649,15,4,43.3,21.1,Boys,Lahore Cantt
+LHR-0173,"Govt. High School, Sector D-I, Township, Lahore",2020,79.71,33.33,69,60.614525139664806,0,78.904,-2.720000000000013,5,352,10,0,35.2,0.0,Boys,Lahore Cantt
+LHR-0174,"Govt. High School Awami Colony Chungi Amer Sadhu, Lahore Cantt",2020,83.33,15.48,84,71.7877094972067,0,79.768,9.329999999999998,5,325,10,1,32.5,9.1,Boys,Lahore Cantt
+LHR-0175,"Govt. Islamia Girls High School, Brandreth Road, Lahore",2020,86.89,13.11,61,84.21787709497207,0,82.664,0.45000000000000284,5,274,11,2,24.9,15.4,Girls,Lahore City
+LHR-0177,Govt. Boys High School Fh. Block No.93 Wafaqi Coloney Lahore.,2020,66.67,16.67,60,23.60335195530726,1,72.13199999999999,-8.329999999999998,5,206,4,0,51.5,0.0,Boys,Lahore City
+LHR-0178,"Govt. Islamia Girls High School, Mustafa Abad (Dharampura), Lahore",2020,80.25,34.57,81,62.150837988826815,0,80.718,0.030000000000001137,5,350,10,1,35.0,9.1,Girls,Lahore Cantt
+LHR-0179,"City Distt. Govt. Boys High School, Salamat Pura, Lahore",2020,62.24,14.69,143,16.201117318435752,1,64.57000000000001,-3.4100000000000037,5,689,17,2,40.5,10.5,Boys,Lahore Cantt
+LHR-0180,Govt. Girls High School Lidher Lahore Cantt.,2020,93.33,32.22,90,96.36871508379889,0,92.424,-3.760000000000005,5,413,11,1,37.5,8.3,Girls,Lahore Cantt
+LHR-0181,"Govt. Najaf High School, Gulberg, Lahore",2020,67.74,17.74,62,27.23463687150838,0,75.21600000000001,4.949999999999996,5,320,6,0,53.3,0.0,Boys,Lahore Cantt
+LHR-0182,"City Distt. Govt. Boys High School, Gulistan Colony Mustafabad, Lahore",2020,70.51,5.13,78,34.91620111731844,0,66.506,3.8400000000000034,5,414,10,0,41.4,0.0,Boys,Lahore Cantt
+LHR-0183,"Govt. Girls High School, Charrar, Lahore Cantt",2020,85.14,24.32,74,77.6536312849162,0,88.886,-3.0999999999999943,5,340,11,2,30.9,15.4,Girls,Lahore Cantt
+LHR-0184,"Govt.Girls High School, Faisal Town Lahore",2020,74.19,19.35,62,45.530726256983236,0,82.348,-13.61,5,339,8,1,42.4,11.1,Girls,Lahore City
+LHR-0185,"Govt. New Fatima Jinnah Girls High School, Misri Shah, Lahore",2020,82.14,23.21,56,67.45810055865921,0,87.212,-5.159999999999997,5,222,6,1,37.0,14.3,Girls,Lahore Cantt
+LHR-0186,"Govt. Rafique-E-Niswan High School, Mustafa Abad(Dharampura), Lahore",2020,86.15,33.85,65,81.84357541899442,0,84.374,-4.469999999999999,5,361,7,0,51.6,0.0,Girls,Lahore Cantt
+LHR-0187,"City Distt. Govt. Girls High School, Railway Colony Mughalpura, Lahore",2020,82.14,26.79,56,67.45810055865921,0,85.764,-1.3700000000000045,5,206,6,0,34.3,0.0,Girls,Lahore Cantt
+LHR-0189,"City Distt. Govt. Boys High School, Ghaziabad, Lahore",2020,54.07,17.04,135,7.82122905027933,1,65.748,-18.800000000000004,5,725,25,3,29.0,10.7,Boys,Lahore Cantt
+LHR-0190,"Govt. High School, Halloki Distt. Lahore Cantt.",2020,53.12,9.38,96,6.983240223463687,1,58.23,-5.210000000000001,5,454,9,0,50.4,0.0,Boys,Lahore Cantt
+LHR-0191,"City Distt. Govt. Boys High School, Tezab Ahata, Lahore",2020,64.29,16.07,56,18.854748603351958,1,56.025999999999996,-3.9599999999999937,5,257,5,0,51.4,0.0,Boys,Lahore Cantt
+LHR-0192,"City District Govt. Girls High School, Green Town, Lahore",2020,95.0,65.0,60,97.20670391061452,0,95.518,-0.060000000000002274,5,269,8,1,33.6,11.1,Girls,Lahore City
+LHR-0193,"Govt. Farooqi Islamia High School, Baghbanpura, Lahore",2020,62.77,14.89,94,17.039106145251395,1,69.50399999999999,-13.999999999999993,5,465,12,2,38.8,14.3,Boys,Lahore Cantt
+LHR-0194,"City Distt. Govt.Boys High School, Momenpura Ravi Road, Lahore",2020,70.0,16.0,100,32.960893854748605,0,74.28,-10.0,5,383,7,3,54.7,30.0,Boys,Lahore City
+LHR-0195,"City Distt. Govt. Girls High School, Pakki Thathi Samanabad, Lahore",2020,72.13,22.95,61,39.10614525139665,0,75.806,-5.010000000000005,5,236,10,0,23.6,0.0,Girls,Lahore Cantt
+LHR-0196,"Govt. Girls High School, Dehli Gate, Lahore",2020,87.5,25.0,64,86.45251396648045,0,90.744,-8.650000000000006,5,260,10,0,26.0,0.0,Girls,Lahore City
+LHR-0197,"Govt. Chughtai Girls High School, Garhi Shahu, Lahore",2020,80.26,13.16,76,62.56983240223464,0,81.202,1.440000000000012,5,416,10,1,41.6,9.1,Girls,Lahore Cantt
+LHR-0198,"Govt. Mussarat Girls High School Bund Road Babu Sabu, Lahore",2020,78.12,19.79,96,55.58659217877096,0,84.916,-12.099999999999994,5,564,18,0,31.3,0.0,Girls,Lahore City
+LHR-0199,"Govt. Muslim High School, No.1, Nishtar Road, Ram Gali, Lahore",2020,60.0,21.67,60,13.687150837988826,1,62.564,-0.3400000000000034,5,237,6,1,39.5,14.3,Boys,Lahore City
+LHR-0200,"City Distt. Govt. Public Model Girls High School, B-Block, Gulberg-Ii, Lahore",2020,70.97,29.03,31,36.312849162011176,0,83.216,-11.89,5,98,4,1,24.5,20.0,Girls,Lahore Cantt
+LHR-0201,"City Distt. Govt. Boys High School, Shahdara Town, Lahore",2020,71.17,20.72,111,37.709497206703915,0,69.452,14.920000000000002,5,492,12,1,41.0,7.7,Boys,Lahore City
+LHR-0202,"Govt. Girls High School, Governor`S House, Lahore",2020,80.0,21.82,55,61.452513966480446,0,89.31,-9.829999999999998,5,257,6,1,42.8,14.3,Girls,Lahore Cantt
+LHR-0203,Govt. Girls High School Lahkhodair Lahore,2020,83.75,23.75,80,73.74301675977654,0,79.35,5.299999999999997,5,373,11,0,33.9,0.0,Girls,Lahore Cantt
+LHR-0204,"Govt. Islamia High School, Mohni Road, Lahore",2020,47.95,10.96,73,3.072625698324022,1,62.53000000000001,-2.729999999999997,5,321,7,0,45.9,0.0,Boys,Lahore City
+LHR-0206,"City Distt. Govt. Jr. Model Girls High School, Daras Barey Mian Moghalpura, Lahore",2020,70.15,11.94,67,33.5195530726257,0,68.53,-13.179999999999993,5,309,9,0,34.3,0.0,Girls,Lahore Cantt
+LHR-0207,"Govt. Forman Girls High School, Shah Alam Market, Lahore",2020,78.57,28.57,42,56.84357541899442,0,87.816,-10.900000000000006,5,250,9,1,27.8,10.0,Girls,Lahore City
+LHR-0209,"Govt. Islamia High School, Sanat Nagar, Lahore",2020,44.93,11.59,69,1.675977653631285,1,68.474,-20.380000000000003,5,251,8,1,31.4,11.1,Boys,Lahore City
+LHR-0210,"City Distt. Govt. Boys High School, Shalimar Town, Lahore",2020,64.63,14.63,82,19.832402234636874,1,71.328,-12.790000000000006,5,394,11,1,35.8,8.3,Boys,Lahore Cantt
+LHR-0212,"Govt. High School, Maraka Quarters Multan Road, Lahore.",2020,66.96,17.86,112,24.860335195530723,1,71.262,-2.1099999999999994,5,521,17,0,30.6,0.0,Boys,Lahore City
+LHR-0213,"City Distt. Govt. Junior Model Girls H/School, Shadman Colony, Lahore",2020,95.35,37.21,43,97.48603351955308,0,82.776,9.64,5,216,6,0,36.0,0.0,Girls,Lahore City
+LHR-0214,"Govt. City Muslim League High School, Said Mitha Bazar, Lahore",2020,57.14,11.9,42,9.916201117318437,1,63.498000000000005,-19.049999999999997,5,209,5,2,41.8,28.6,Boys,Lahore City
+LHR-0215,"Govt. M.I. Happy High School, Sanda Road, Lahore",2020,64.58,22.92,48,19.553072625698324,1,66.512,-10.930000000000007,5,213,6,0,35.5,0.0,Boys,Lahore City
+LHR-0216,Govt. Model Girls High School Wahdat Road Lahore,2020,72.04,31.18,93,38.547486033519554,0,85.1325,-13.219999999999999,4,381,9,0,42.3,0.0,Girls,Lahore City
+LHR-0219,"Govt. Sulemania Public High School, Samanabad, Lahore",2020,48.33,8.33,60,3.6312849162011176,1,59.336,-13.030000000000001,5,207,6,2,34.5,25.0,Boys,Lahore Cantt
+LHR-0220,Govt. Girls High School Fg Block No.94 Wafaqi Colony Lahore,2020,79.66,37.29,59,60.19553072625698,0,86.18199999999999,-13.579999999999998,5,339,12,0,28.2,0.0,Girls,Lahore City
+LHR-0221,"Govt. High School, Governor`S House, Lahore",2020,72.41,17.24,87,40.22346368715084,0,77.74199999999999,-5.640000000000001,5,440,11,0,40.0,0.0,Boys,Lahore Cantt
+LHR-0222,"Govt. High School, Niaz Beg, Multan Road, Lahore",2020,51.46,6.8,103,5.58659217877095,1,69.702,-15.609999999999992,5,399,9,2,44.3,18.2,Boys,Lahore City
+LHR-0223,"Govt. Modern Girls High School, Qila Gujjar Singh, Lahore",2020,88.46,21.15,52,88.8268156424581,0,86.31800000000001,12.599999999999994,5,289,8,1,36.1,11.1,Girls,Lahore City
+LHR-0224,"City Distt. Govt. Boys High School, Walton Air Port, Lahore",2020,69.23,15.38,65,30.8659217877095,0,75.40799999999999,-8.319999999999993,5,369,12,2,30.8,14.3,Boys,Lahore Cantt
+LHR-0225,"Govt. Girls High School, Napier Road, Lahore",2020,76.0,30.0,50,50.27932960893855,0,79.478,-0.9200000000000017,5,291,8,1,36.4,11.1,Girls,Lahore City
+LHR-0226,"Govt. Girls High School, Dullo Khurd District Lahore",2020,72.55,9.8,51,40.78212290502793,0,71.828,-12.740000000000009,5,219,6,1,36.5,14.3,Girls,Lahore Cantt
+LHR-0227,"Govt. High School, Bhasin (Lahore Cantt)",2020,70.97,19.35,31,36.312849162011176,0,58.73199999999999,-1.4399999999999977,5,124,4,1,31.0,20.0,Boys,Lahore Cantt
+LHR-0228,Govt. High School Lakho Dair Lahore Cantt,2020,63.38,5.63,71,17.877094972067038,1,77.554,-6.32,5,325,6,0,54.2,0.0,Boys,Lahore Cantt
+LHR-0229,"Govt. Muslim Girls High School, Dryport, Mughalpura, Lahore",2020,80.0,23.64,55,61.452513966480446,0,85.118,-10.319999999999993,5,244,9,0,27.1,0.0,Girls,Lahore Cantt
+LHR-0230,"Govt. Tehzib Ul Binat High School, Takia Sadhuan Lahore.",2020,60.78,15.69,51,14.52513966480447,1,79.734,-27.86,5,201,6,0,33.5,0.0,Girls,Lahore City
+LHR-0231,"Govt. Islamia High School, Chah Miran, Lahore",2020,76.71,15.07,73,52.6536312849162,0,76.31800000000001,-12.52000000000001,5,353,12,2,29.4,14.3,Boys,Lahore Cantt
+LHR-0235,"Govt. Tariq High School, Lahore Cantt",2020,45.71,5.71,35,1.9553072625698324,1,67.84,-34.29,5,141,4,1,35.2,20.0,Boys,Lahore Cantt
+LHR-0236,"Govt. Pakistan Model High School, Rehmanpura, Lahore",2020,45.83,16.67,24,2.2346368715083798,1,58.605999999999995,-2.5600000000000023,5,123,4,0,30.8,0.0,Boys,Lahore Cantt
+LHR-0237,"Govt. High School, Shamke Bhattian, Lahore",2020,72.73,15.15,33,41.06145251396648,0,59.284000000000006,25.46,5,191,8,1,23.9,11.1,Boys,Lahore City
+LHR-0238,"Govt. High School Mughal Pura, Lahore.",2020,51.92,5.77,52,5.865921787709497,1,59.141999999999996,-9.979999999999997,5,227,6,1,37.8,14.3,Boys,Lahore Cantt
+LHR-0239,"City Distt. Govt. Boys Secondary School, Wahdat Colony, Lahore",2020,52.78,22.22,36,6.70391061452514,1,55.105999999999995,-5.759999999999998,5,182,6,0,30.3,0.0,Boys,Lahore Cantt
+LHR-0240,"Govt.Deaf&Defective Hearing H/School For Boys, Gulberg Ii, Lahore",2020,100.0,93.75,32,99.30167597765363,0,98.858,0.0,5,117,4,1,29.2,20.0,Boys,Lahore Cantt
+LHR-0241,"City Distt. Govt. Boys High School, Islampura (Krishan Nagar), Lahore",2020,76.06,21.13,71,50.5586592178771,0,83.966,-10.780000000000001,5,347,10,4,34.7,28.6,Boys,Lahore City
+LHR-0242,"Govt. Model High School Shah Alam Gate, Lahore",2020,56.76,10.81,37,8.938547486033519,1,61.774,-11.990000000000002,5,203,5,1,40.6,16.7,Boys,Lahore City
+LHR-0243,"Govt. Rafa-I-Aam Girls High School, Mozang, Lahore",2020,80.43,23.91,46,62.849162011173185,0,81.00399999999999,-19.569999999999993,5,295,14,0,21.1,0.0,Girls,Lahore City
+LHR-0245,Govt. Model Girls High School Canal View Lahore,2020,80.88,26.47,68,64.24581005586593,0,93.806,-19.120000000000005,5,311,6,0,51.8,0.0,Girls,Lahore City
+LHR-0246,Govt. Tehzeb-Ul-Binat Model Girls High School Township Lahore,2020,82.35,19.61,51,68.43575418994413,0,82.85499999999999,5.609999999999999,4,259,11,1,23.5,8.3,Girls,Lahore Cantt
+LHR-0247,"Govt. High Scool, Padhana (Lahore Cantt.)",2020,72.88,8.47,59,41.62011173184357,0,84.452,-18.35000000000001,5,298,9,0,33.1,0.0,Boys,Lahore Cantt
+LHR-0248,"Govt. Junior Model High School, Model Town, Lahore",2020,73.77,19.67,61,44.134078212290504,0,71.714,-0.46999999999999886,5,292,5,0,58.4,0.0,Boys,Lahore Cantt
+LHR-0249,"Govt. High School, Jia Bagga (Lahore)",2020,73.87,18.92,111,44.41340782122905,0,64.026,-0.19999999999998863,5,410,6,0,68.3,0.0,Boys,Lahore Cantt
+LHR-0251,"Govt. Girls High School, Shamke Bhattian (Lahore)",2020,86.05,23.26,86,81.56424581005587,0,84.446,-2.049999999999997,5,346,11,1,31.5,8.3,Girls,Lahore City
+LHR-0252,"Govt. High School, Karbath, Lahore Cantt",2020,67.35,10.2,49,25.837988826815643,0,74.66,-11.030000000000001,5,219,5,0,43.8,0.0,Boys,Lahore Cantt
+LHR-0253,"Govt. Girls High School, Padhana, Lahore",2020,62.96,12.35,81,17.318435754189945,1,71.892,-20.369999999999997,5,331,7,1,47.3,12.5,Girls,Lahore Cantt
+LHR-0255,"City District Govt. Boys High School, Chota Gawan Match Factory Shahdara Lahore",2020,76.12,26.87,67,51.117318435754186,0,74.598,0.6800000000000068,5,375,10,0,37.5,0.0,Boys,Lahore City
+LHR-0257,"Govt. City Girls High School, Nisbat Road, Lahore",2020,63.64,6.82,44,18.156424581005588,1,73.59400000000001,-9.530000000000001,5,184,5,1,36.8,16.7,Girls,Lahore City
+LHR-0258,"Govt. Girls Model School, Shahrah Aiwan-E-Tajarat, Lahore",2020,82.22,15.56,45,67.87709497206704,0,65.098,6.609999999999999,5,208,7,1,29.7,12.5,Girls,Lahore City
+LHR-0259,"Govt. Saint Francis High School, 8-Al Barooni Road, Lahore",2020,70.0,20.0,40,32.960893854748605,0,77.91,-8.260000000000005,5,171,4,1,42.8,20.0,Boys,Lahore City
+LHR-0260,"Govt. Girls High School, Jia Bagga (Lahore)",2020,86.79,28.3,53,83.79888268156425,0,83.76599999999999,0.5800000000000125,5,262,11,1,23.8,8.3,Girls,Lahore City
+LHR-0262,"Govt. High School, Mohlanwal, Lahore",2020,67.35,12.24,49,25.837988826815643,0,64.424,12.089999999999996,5,199,5,1,39.8,16.7,Boys,Lahore City
+LHR-0263,"Govt. High School, Sultanke (Lahore)",2020,57.14,9.52,42,9.916201117318437,1,74.848,-22.86,5,169,4,0,42.2,0.0,Boys,Lahore City
+LHR-0265,"Govt. Girls High School, Kamahan, Lahore",2020,73.75,26.25,80,43.85474860335196,0,71.25800000000001,-7.329999999999998,5,453,12,1,37.8,7.7,Girls,Lahore Cantt
+LHR-0266,"City Distt. Govt. Boys High School, G.T.Road, Baghbanpura, Lahore",2020,61.19,13.43,67,14.804469273743019,1,63.222,1.769999999999996,5,357,7,2,51.0,22.2,Boys,Lahore Cantt
+LHR-0268,"Govt. Talimul Binat High School, Shisha Moti Bazar, Lahore",2020,67.65,23.53,34,26.81564245810056,0,84.9,-26.22999999999999,5,158,4,1,39.5,20.0,Girls,Lahore City
+LHR-0270,"Govt. Community High School, Noor Shah Road, Mozang, Lahore",2020,58.06,6.45,31,11.59217877094972,1,56.9,-0.759999999999998,5,155,4,0,38.8,0.0,Boys,Lahore City
+LHR-0271,"City Distt. Govt.Girls High School, Qila Gujar Singh, Lahore",2020,68.0,4.0,25,28.212290502793298,0,65.562,1.3299999999999983,5,157,6,0,26.2,0.0,Girls,Lahore City
+LHR-0272,"Govt. Boys High School Jallo Station, Lahore",2020,48.19,7.23,83,3.35195530726257,1,63.553999999999995,-28.17,5,323,7,1,46.1,12.5,Boys,Lahore Cantt
+LHR-0273,"City District Govt. Boys High School, Kot Kambo, Babu Sabu, Band Road, Lahore",2020,65.71,11.43,70,21.648044692737432,1,74.178,-11.560000000000002,5,265,7,0,37.9,0.0,Boys,Lahore City
+LHR-0274,"Govt. High School, Hudiara (Lahore)",2020,68.54,11.24,89,29.329608938547487,0,76.56800000000001,6.160000000000004,5,457,8,2,57.1,20.0,Boys,Lahore Cantt
+LHR-0275,"Govt. Dar Ul Niswan Girls High School, 65-A Jail Road, Lahore",2020,82.76,34.48,29,69.41340782122904,0,72.514,7.150000000000006,5,136,4,1,34.0,20.0,Girls,Lahore City
+LHR-0276,"City Distt. Govt. Junior Model Girls High School, Mozang Adda, Lahore",2020,87.5,37.5,16,86.45251396648045,0,75.53399999999999,6.25,5,83,4,0,20.8,0.0,Girls,Lahore City
+LHR-0277,"Govt. High School, Shahzada Lahore",2020,43.66,12.68,71,1.3966480446927374,1,66.44,-20.86,5,333,10,1,33.3,9.1,Boys,Lahore Cantt
+LHR-0278,Govt. Girls High School Ganga Ice Factory Gulberg Ii Lahore,2020,82.76,3.45,29,69.41340782122904,0,83.135,-2.530000000000001,4,180,7,1,25.7,12.5,Girls,Lahore Cantt
+LHR-0279,"Govt. High School Lakkhoki, Lahore",2020,71.15,13.46,52,37.43016759776536,0,74.962,4.480000000000004,5,258,5,0,51.6,0.0,Boys,Lahore Cantt
+LHR-0280,"City District Govt. High School, Haji Kot, Kala Khatai Road, Shahdara, Lahore",2020,69.57,13.04,23,32.122905027932966,0,65.728,23.419999999999995,5,97,4,0,24.2,0.0,Boys,Lahore City
+LHR-0281,"Govt. Girls High School Samsani Khuai Johar Town, Lahore",2020,78.57,7.14,14,56.84357541899442,0,84.602,-15.870000000000005,5,88,4,1,22.0,20.0,Girls,Lahore Cantt
+LHR-0282,"Govt. Junior Model Girls High School, Wahdat Colony, Lahore",2020,53.66,9.76,41,7.262569832402235,1,68.63199999999999,-21.900000000000006,5,190,9,0,21.1,0.0,Girls,Lahore City
+LHR-0283,"Govt. Islamia High School, Samanabad, Lahore",2020,52.17,21.74,23,6.145251396648044,1,60.67999999999999,-2.0,5,135,4,2,33.8,33.3,Boys,Lahore Cantt
+LHR-0284,"City Distt. Govt. Boys High School, Pindi Rajputan, Lahore",2020,51.02,8.16,49,5.307262569832402,1,65.286,-19.71,5,290,7,0,41.4,0.0,Boys,Lahore Cantt
+LHR-0285,"City Distt. Govt. Boys High School, Railway Engin Shed, Lahore",2020,36.73,6.12,49,0.8379888268156425,1,56.984,-20.090000000000003,5,210,6,0,35.0,0.0,Boys,Lahore Cantt
+LHR-0286,"Govt. Deaf & Defective Hearing H/School For Girls, Rajgarh Road, Lahore",2020,100.0,100.0,22,99.30167597765363,0,100.0,0.0,5,117,4,2,29.2,33.3,Girls,Lahore City
+LHR-0287,"City Distt. Govt. Boys Model High School, Jahangir Abad Misri Shah, Lahore",2020,57.14,6.12,49,9.916201117318437,1,72.34200000000001,-19.650000000000006,5,168,4,1,42.0,20.0,Boys,Lahore Cantt
+LHR-0289,"Govt. Girls High School Bohbatian, Lahore",2020,93.02,25.58,43,95.81005586592178,0,89.974,-6.980000000000004,5,242,8,0,30.2,0.0,Girls,Lahore City
+LHR-0290,"Govt. High School, Barki Lahore",2020,48.78,3.66,82,4.189944134078212,1,68.458,-14.68,5,297,7,0,42.4,0.0,Boys,Lahore Cantt
+LHR-0292,"Govt. New Model Girls High School, Dev Samaj Road, Lahore",2020,77.42,29.03,31,54.329608938547494,0,80.542,-6.959999999999994,5,171,5,1,34.2,16.7,Girls,Lahore City
+LHR-0293,"City Distt. Govt. Junior Model Girls High School, Sohwari Mughal Pura, Lahore",2020,68.29,17.07,41,28.77094972067039,0,69.272,-5.519999999999996,5,189,4,1,47.2,20.0,Girls,Lahore Cantt
+LHR-0295,"Govt. High School, Wahga (Lahore)",2020,74.07,3.7,27,45.2513966480447,0,61.04600000000001,14.97999999999999,5,153,4,0,38.2,0.0,Boys,Lahore Cantt
+LHR-0296,"Govt. High School, Wahgrian, Lahore Cantt",2020,66.67,4.76,21,23.60335195530726,1,64.70599999999999,-11.11,5,101,4,2,25.2,33.3,Boys,Lahore Cantt
+LHR-0297,"Govt. Model Girls High School Gulberg, Lahore",2020,80.95,23.81,42,64.52513966480447,0,88.19,-9.289999999999992,5,249,7,0,35.6,0.0,Girls,Lahore Cantt
+LHR-0298,"Govt. Girls High School Sundar, Lahore",2020,75.0,11.67,60,47.76536312849162,0,77.56,-6.480000000000004,5,256,8,0,32.0,0.0,Girls,Lahore City
+LHR-0300,"Govt. Girls High School, Rakh Chandrai, Lahore Cantt",2020,87.27,25.45,55,85.75418994413407,0,83.376,2.1599999999999966,5,249,7,1,35.6,12.5,Girls,Lahore Cantt
+LHR-0301,"City Distt. Govt. Boys High School, Basti Sadan Shah Colony, Upper Mall, Lahore",2020,61.54,10.26,39,15.502793296089385,1,61.254000000000005,-8.830000000000005,5,228,5,0,45.6,0.0,Boys,Lahore Cantt
+LHR-0302,Govt. Girls High School Hallo Ke Lahore,2020,86.89,21.31,61,84.21787709497207,0,87.014,-1.5699999999999932,5,247,13,0,19.0,0.0,Girls,Lahore City
+LHR-0303,Govt. High School Bagrian Lahore,2020,73.97,17.81,73,44.97206703910614,0,74.202,10.04,5,346,7,0,49.4,0.0,Boys,Lahore Cantt
+LHR-0305,"City Distt. Govt. Jr. Model Girls High School, Paisa Ikhbar, Lahore",2020,86.49,32.43,37,82.9608938547486,0,81.566,-5.180000000000007,5,136,4,0,34.0,0.0,Girls,Lahore City
+LHR-0306,Govt. Model High School Kahna Nau District Lahore,2020,56.52,14.13,92,8.659217877094973,1,66.334,-3.479999999999997,5,455,14,1,32.5,6.7,Boys,Lahore Cantt
+LHR-0307,"City Distt. Govt. Boys High School, Hanif Park, Lahore",2020,60.53,5.26,38,14.24581005586592,1,70.922,-13.280000000000001,5,192,5,0,38.4,0.0,Boys,Lahore City
+LHR-0309,"Govt. High School, Lahore Cantt",2020,70.37,11.11,27,34.21787709497207,0,78.312,-3.819999999999993,5,133,4,1,33.2,20.0,Boys,Lahore Cantt
+LHR-0310,"Govt. Girls High School P.A.F. Iqbal Camp, Lahore Cantt",2020,100.0,33.33,9,99.30167597765363,0,87.602,13.64,5,91,4,0,22.8,0.0,Girls,Lahore Cantt
+LHR-0311,"Govt. Rehman Girls High School, Beadan Road, Lahore",2020,90.0,20.0,20,90.64245810055866,0,74.672,8.180000000000007,5,134,4,0,33.5,0.0,Girls,Lahore Cantt
+LHR-0312,Govt. Girls High School Ghawind Lahore Cantt,2020,70.97,12.9,31,36.312849162011176,0,79.03,-18.5,5,199,5,0,39.8,0.0,Girls,Lahore Cantt
+LHR-0315,"Govt. High School, Narwar, Lahore",2020,75.0,0.0,32,47.76536312849162,0,68.058,4.730000000000004,5,198,5,1,39.6,16.7,Boys,Lahore Cantt
+LHR-0317,"City Distt. Govt. Girls High School, Mian Mir Sahib, Lahore",2020,72.22,22.22,18,39.80446927374302,0,73.476,-14.450000000000003,5,124,4,0,31.0,0.0,Girls,Lahore Cantt
+LHR-0318,"City Distt. Govt. Boys High School, Railway Pakka Quarters Mughalpura, Lahore",2020,66.67,7.41,27,23.60335195530726,1,61.874,-10.25,5,193,6,4,32.2,40.0,Boys,Lahore Cantt
+LHR-0319,Govt. Girls High School Nishat Colony Lahore Cantt.,2020,84.78,30.43,46,76.53631284916202,0,90.1625,-6.890000000000001,4,291,7,3,41.6,30.0,Girls,Lahore Cantt
+LHR-0320,"Govt. High School, Chambropur, Raiwind Road Lahore",2020,69.39,16.33,49,31.70391061452514,0,64.524,7.490000000000002,5,231,8,1,28.9,11.1,Boys,Lahore City
+LHR-0321,Govt. High School Kacha Lahore City,2020,45.95,8.11,37,2.793296089385475,1,62.34400000000001,-22.61999999999999,5,171,4,1,42.8,20.0,Boys,Lahore Cantt
+LHR-0322,Govt. High School Gajo Mata Lahore,2020,68.57,14.29,35,29.608938547486037,0,66.944,2.779999999999987,5,174,4,0,43.5,0.0,Boys,Lahore Cantt
+LHR-0323,"City Distt. Govt. Boys High School, Sheesh Mahal Bilal Gunj, Lahore",2020,48.65,8.11,37,3.910614525139665,1,62.402,-14.14,5,145,4,1,36.2,20.0,Boys,Lahore City
+LHR-0324,"Govt. High School, Ladheke Unche (Lahore)",2020,59.26,3.7,27,13.40782122905028,1,66.772,-9.160000000000004,5,119,4,0,29.8,0.0,Boys,Lahore Cantt
+LHR-0325,Govt. Girls High School Sadhoki Lahorecantt.,2020,93.1,41.38,29,96.08938547486034,0,91.104,-6.900000000000006,5,136,4,0,34.0,0.0,Girls,Lahore Cantt
+LHR-0326,"Govt. Central H/S For The Deaf, 40-T Gung Mahal, Gulberg-Ii, Lahore",2020,100.0,100.0,21,99.30167597765363,0,98.18199999999999,0.0,5,136,4,1,34.0,20.0,Co-education,Lahore Cantt
+LHR-0327,"Govt. Girls High School Barkat Market New Garden Town, Lahore",2020,78.95,31.58,38,58.240223463687144,0,88.08,-14.989999999999995,5,214,10,2,21.4,16.7,Girls,Lahore Cantt
+LHR-0328,"Govt. Bashir Memorial Girls High School, Ferozepur Road, Lahore",2020,58.33,8.33,12,12.430167597765362,1,73.696,-16.67,5,70,4,1,17.5,20.0,Girls,Lahore Cantt
+LHR-0329,Govt. High School Ghwind Lahore Cantt.,2020,36.36,0.0,33,0.5586592178770949,1,62.803999999999995,-44.59,5,183,6,3,30.5,33.3,Boys,Lahore Cantt
+LHR-0331,Govt. High School Hanjarwal Multan Road Lahore,2020,64.29,0.0,14,18.854748603351958,1,72.608,-35.709999999999994,5,93,4,0,23.2,0.0,Boys,Lahore City
+LHR-0332,"Govt. Girls High School, Haveli Kabli Mall, Lahore",2020,100.0,33.33,9,99.30167597765363,0,85.574,7.689999999999998,5,39,4,0,9.8,0.0,Girls,Lahore City
+LHR-0333,"Govt. Girls High School, Malik Pur, Lahore",2020,77.78,33.33,27,55.167597765363126,0,69.238,2.780000000000001,5,120,4,0,30.0,0.0,Girls,Lahore Cantt
+LHR-0334,"Govt. High School, Pandoki (Lahore)",2020,62.5,7.14,56,16.620111731843576,1,74.224,6.439999999999998,5,229,7,2,32.7,22.2,Boys,Lahore Cantt
+LHR-0335,"City Distt. Govt. Boys High School, Takia Lahri Shah Pir Ghazi Road(Ichhra), Lahore",2020,58.06,9.68,31,11.59217877094972,1,75.592,-0.269999999999996,5,165,4,0,41.2,0.0,Boys,Lahore Cantt
+LHR-0336,"City Distt. Govt. Boys High School, Gawalmindi, Lahore",2020,75.0,21.43,28,47.76536312849162,0,80.34,-15.909999999999997,5,134,4,1,33.5,20.0,Boys,Lahore City
+LHR-0337,Govt. Girls High School Jahman Lahore,2020,61.54,3.85,26,15.502793296089385,1,66.708,-5.130000000000003,5,149,5,3,29.8,37.5,Girls,Lahore Cantt
+LHR-0338,Govt. Institute For The Blind Girls 128-A Khyber Block Allama Iqbal Town Lahore.,2020,85.71,0.0,7,80.3072625698324,0,81.4275,-14.290000000000006,4,78,4,1,19.5,20.0,Girls,Lahore City
+LHR-0339,"Govt. Institute For Blind Inside Sheranwala Gate, Lahore",2020,62.5,0.0,8,16.620111731843576,1,75.5,-17.5,5,88,4,0,22.0,0.0,Boys,Lahore City
+LHR-0340,"Govt. Model Girls High School, Ashiana Scheme # 1, Nishtar Town, Lahore",2020,90.48,47.62,21,91.89944134078212,0,77.27799999999999,-9.519999999999996,5,116,4,1,29.0,20.0,Girls,Lahore Cantt
+LHR-0341,Govt. Girls High School Thay Panju Kahna Nau Lahore,2020,84.21,10.53,19,75.13966480446928,0,88.1125,4.209999999999994,4,77,4,0,19.2,0.0,Girls,Lahore Cantt
+LHR-0342,"Govt. School For Physically Disabled Children 7-8 B Punch Hous Colony Chuburji, Lahore",2020,0.0,0.0,1,0.27932960893854747,1,66.66666666666667,-100.0,3,31,4,1,7.8,20.0,Boys,Lahore City
+LHR-0343,"Govt. Boys Comprehensive High School, Ghorey Shah, Lahore",2020,65.49,21.96,510,21.22905027932961,1,68.8125,-10.13000000000001,4,2209,55,8,40.2,12.7,Boys,Lahore Cantt
+LHR-0344,"Govt. Girls High School, Multan Road, Chung, Lahore",2020,93.87,34.82,359,96.92737430167597,0,89.01,4.070000000000007,4,1532,41,4,37.4,8.9,Girls,Lahore City
+LHR-0345,"Govt. Girls High School, Shahdara Town, Lahore",2020,84.3,34.16,363,75.83798882681563,0,88.2125,-6.540000000000006,4,1240,27,4,45.9,12.9,Girls,Lahore City
+LHR-0346,"Govt. Progressive Girls High School, 752-B, R-Block, Model Town Ext., Lahore",2020,87.97,28.22,241,88.26815642458101,0,88.2675,-3.6299999999999955,4,1125,57,3,19.7,5.0,Girls,Lahore Cantt
+LHR-0347,"Govt. Girls High School, Umer Block, Allama Iqbal Town, Lahore",2020,85.55,42.19,256,79.05027932960894,0,87.9875,-6.530000000000001,4,1111,38,3,29.2,7.3,Girls,Lahore City
+LHR-0348,"Govt. Tahir Model Girls High School, Shalimar Town, Lahore",2020,91.19,41.85,227,94.1340782122905,0,83.7,4.920000000000002,4,1001,28,0,35.8,0.0,Girls,Lahore Cantt
+LHR-0349,"Govt. High School, Heir Lahore",2020,57.34,5.59,143,10.893854748603351,1,63.575,-2.6599999999999966,4,629,24,1,26.2,4.0,Boys,Lahore Cantt
+LHR-0350,Govt. Girls High School Muhammad Pura Ghazi Road Shoukat Town Lahore,2020,81.1,26.77,127,66.20111731843575,0,85.56,-5.13000000000001,4,442,9,0,49.1,0.0,Girls,Lahore Cantt
+LHR-0351,"Govt. Girls High School, Heir, Lahore",2020,75.66,15.79,152,49.162011173184354,0,78.2325,-18.460000000000008,4,748,19,0,39.4,0.0,Girls,Lahore Cantt
+LHR-0352,"Master Ghulam Muhammad City District Govt. Boys High School Jia Musa Shahdara, Lahore",2020,68.66,23.13,134,29.88826815642458,0,77.2825,-10.11,4,461,9,2,51.2,18.2,Boys,Lahore City
+LHR-0353,"Govt. High School, Kamahan, Lahore",2020,77.57,14.95,107,54.7486033519553,0,70.2875,2.989999999999995,4,552,16,5,34.5,23.8,Boys,Lahore Cantt
+LHR-0354,"Govt. Anjuman-E-Islamia Girls High School, Gwalmandi, Lahore",2020,91.23,15.79,57,94.41340782122904,0,83.1125,6.230000000000004,4,315,7,2,45.0,22.2,Girls,Lahore City
+LHR-0355,"Govt. High School, Jodhu Dheer, Raiwind, Lahore",2020,57.33,13.33,75,10.614525139664805,1,58.41,6.659999999999997,4,349,7,0,49.9,0.0,Boys,Lahore City
+LHR-0356,"Govt. Girls High School, Keer Khurd, Lahore Cantt",2020,83.65,27.88,104,73.18435754189943,0,86.3475,3.3599999999999994,4,392,10,4,39.2,28.6,Girls,Lahore Cantt
+LHR-0357,"Govt. Girls High School, Hanjerwal, Lahore",2020,74.74,23.16,95,46.927374301675975,0,79.5625,5.269999999999996,4,310,8,1,38.8,11.1,Girls,Lahore City
+LHR-0358,"Govt. Shahab-Ud-Din Girls High School Rawan Shah Kamal Road Ichhra, Lahore",2020,98.63,34.25,73,98.32402234636871,0,93.97749999999999,1.1299999999999955,4,353,9,0,39.2,0.0,Girls,Lahore Cantt
+LHR-0359,"Govt. Modern Girls High School, _X0004_Mughalpur Shalimar Link Road Lahore",2020,90.09,39.64,111,91.20111731843575,0,85.3975,5.88000000000001,4,517,18,0,28.7,0.0,Girls,Lahore Cantt
+LHR-0360,"City Distt. Govt. Junior Model Girls High School, Lohari Gate, Lahore",2020,82.98,19.15,47,70.25139664804469,0,78.11,7.469999999999999,4,293,9,0,32.6,0.0,Girls,Lahore City
+LHR-0361,"Govt. High School, Block # 13, Town Ship, Lahore",2020,66.67,14.81,54,23.60335195530726,1,75.85,-11.760000000000005,4,166,4,0,41.5,0.0,Boys,Lahore Cantt
+LHR-0362,"Govt. High School, Canal Park, Block-F, Main Market, Gulberg-Ii, Lahore",2020,58.82,11.76,34,12.849162011173185,1,73.135,-20.43,4,155,4,0,38.8,0.0,Boys,Lahore Cantt
+LHR-0363,"Govt. Boys High School, Saraich, Lahore Cantt",2020,64.71,13.73,51,20.53072625698324,1,66.44749999999999,9.609999999999992,4,218,5,0,43.6,0.0,Boys,Lahore Cantt
+LHR-0364,"City District Govt. Junior Model Girls High School, Allama Iqbal Road, Ghari Shau, Lahore",2020,61.29,6.45,31,15.083798882681565,1,67.685,-9.68,4,189,7,2,27.0,22.2,Girls,Lahore Cantt
+LHR-0365,"Govt. F.D. Model High School, Garden Town, Lahore",2020,67.44,18.6,43,26.256983240223462,0,55.332499999999996,14.809999999999995,4,168,4,1,42.0,20.0,Boys,Lahore Cantt
+LHR-0366,"Govt. Model Girls High School, Elahi Park, Wassanpura, Lahore",2020,83.33,30.0,30,71.7877094972067,0,86.6725,-5.960000000000008,4,144,4,1,36.0,20.0,Girls,Lahore Cantt
+LHR-0367,"Govt. High School, E-Block, Sabzazar, Lahore",2020,67.95,26.92,78,27.932960893854748,0,77.805,-13.86999999999999,4,407,12,0,33.9,0.0,Boys,Lahore City
+LHR-0368,"City Distt. Govt. Junior Model Girls High School, Rajgarh, Lahore",2020,89.29,28.57,28,89.66480446927375,0,90.8725,-0.36999999999999034,4,159,6,1,26.5,14.3,Girls,Lahore City
+LHR-0369,"Govt. Girls High School, Sultankay, Lahore",2020,85.71,14.29,14,80.3072625698324,0,74.7375,-2.530000000000001,4,115,4,0,28.8,0.0,Girls,Lahore City
+LHR-0370,"City District Govt. Girls High School, Baja Line, Lahore",2020,41.67,0.0,12,1.1173184357541899,1,54.067499999999995,-47.22,4,98,4,1,24.5,20.0,Girls,Lahore City
+LHR-0371,"Govt. Girls High School, Kahna Nau, District Lahore",2020,86.52,30.73,423,83.24022346368714,0,88.40333333333332,-5.109999999999999,3,1886,56,2,33.7,3.4,Girls,Lahore Cantt
+LHR-0372,"City Distt. Govt. Girls High School, Fateh Garh Pul, Moghalpura, Lahore",2020,80.8,26.93,323,63.96648044692738,0,84.41333333333334,-1.769999999999996,3,1179,26,2,45.3,7.1,Girls,Lahore Cantt
+LHR-0373,"Govt. High School, Kot Lakhpat, Township, Lahore",2020,73.93,28.02,257,44.6927374301676,0,77.52,-4.289999999999992,3,1318,28,2,47.1,6.7,Boys,Lahore City
+LHR-0374,"Govt. High School, Raiwind, Lahore",2020,74.64,23.19,276,46.64804469273743,0,72.70666666666666,0.769999999999996,3,1098,25,0,43.9,0.0,Boys,Lahore City
+LHR-0375,"Govt. High School, Ali Raza Abad, Lahore",2020,62.18,14.29,119,15.921787709497206,1,62.57333333333333,0.759999999999998,3,427,10,2,42.7,16.7,Boys,Lahore City
+LHR-0376,"City Distt. Govt. Junior Model Girls High School, Rehmanpura, Ichhra, Lahore",2020,79.1,28.36,134,58.93854748603352,0,81.19333333333333,-4.230000000000004,3,489,10,0,48.9,0.0,Girls,Lahore Cantt
+LHR-0377,"Govt. Model High School, Chungi Gujjar Pura, Lahore Cantt",2020,52.69,12.9,93,6.424581005586592,1,60.0,-8.29,3,373,9,0,41.4,0.0,Boys,Lahore Cantt
+LHR-0378,"City Distt. Govt. Boys High School, Qainchi Amer Sadhu, Ferozpur Road, Lahore",2020,53.91,10.43,115,7.5418994413407825,1,57.65333333333333,-3.9200000000000017,3,463,20,1,23.2,4.8,Boys,Lahore Cantt
+LHR-0379,"Govt. Girls High School, Basti Sadan Shah, Upper Mall, Lahore",2020,75.79,26.32,95,49.72067039106145,0,80.98,-9.919999999999987,3,382,9,2,42.4,18.2,Girls,Lahore City
+LHR-0380,"Govt. Iqbal High School, Allama Iqbal Road, Ghari Shahu, Lahore",2020,73.74,20.2,99,43.575418994413404,0,82.02333333333333,-13.219999999999999,3,509,14,1,36.4,6.7,Boys,Lahore Cantt
+LHR-0381,"City Distt. Govt. Jr. Model Girls High School, Gulistan Colony, Mustafabad, Lahore",2020,87.91,32.97,91,87.70949720670392,0,87.90333333333332,5.859999999999999,3,426,13,0,32.8,0.0,Girls,Lahore Cantt
+LHR-0382,"Govt. High School, Arayan, District Lahore",2020,70.93,12.79,86,35.754189944134076,0,54.30666666666667,22.690000000000005,3,475,9,0,52.8,0.0,Boys,Lahore City
+LHR-0383,"Govt. Girls High School, Rampura Jagir, Lahore",2020,65.71,12.86,70,21.648044692737432,1,74.60333333333334,-1.980000000000004,3,343,15,1,22.9,6.2,Girls,Lahore Cantt
+LHR-0384,"Govt. High School, Behari Colony, Green Town, Lahore",2020,55.1,8.16,49,8.379888268156424,1,62.669999999999995,-8.170000000000002,3,207,7,0,29.6,0.0,Boys,Lahore Cantt
+LHR-0385,"City Distt. Govt. Boys High School, Block # 4, Sector D-Ii, Green Town, Lahore",2020,77.38,38.1,84,53.770949720670394,0,81.83333333333333,-0.5400000000000063,3,344,13,0,26.5,0.0,Boys,Lahore Cantt
+LHR-0386,"City Distt. Govt. Junior Model Girls High School, , Shadbagh, Lahore",2020,85.25,34.43,61,78.2122905027933,0,88.43333333333334,-1.0499999999999972,3,364,13,2,28.0,13.3,Girls,Lahore Cantt
+LHR-0387,"Govt. Girls High School, R.A Bazar, Lahore Cantt",2020,91.3,32.61,46,94.6927374301676,0,90.62333333333333,-6.659999999999997,3,181,5,0,36.2,0.0,Girls,Lahore Cantt
+LHR-0388,"City Distt. Govt. Boys High School, Ramgarh, Mujahadabad, Mughalpura, Lahore",2020,54.17,4.17,24,8.100558659217876,1,48.446666666666665,18.0,3,158,4,1,39.5,20.0,Boys,Lahore Cantt
+LHR-0389,"Govt. Girls High School, Jora Pir Colony, Baghbanpura, Lahore",2020,68.42,15.79,38,29.05027932960894,0,74.17,-8.25,3,205,6,1,34.2,14.3,Girls,Lahore Cantt
+LHR-0391,"Govt. Girls High School, Boghan, Nishter Town, Lahore",2020,82.98,23.4,47,70.25139664804469,0,79.96333333333332,-7.259999999999991,3,158,10,0,15.8,0.0,Girls,Lahore Cantt
+LHR-0392,"City Distt. Govt. Girls High School, Opposite Police Station, Wahdat Road, Lahore",2020,66.67,38.1,21,23.60335195530726,1,80.35666666666667,-28.78,3,134,4,0,33.5,0.0,Girls,Lahore Cantt
+LHR-0393,"Govt. Boys High School, Jahman, Lahore Cantt",2020,58.33,12.5,24,12.430167597765362,1,68.21,0.269999999999996,3,115,4,2,28.8,33.3,Boys,Lahore Cantt
+LHR-0394,"Govt. Girls High School, Shadiwal Majha, Johar Town, Lahore",2020,93.75,43.75,16,96.64804469273743,0,93.75,-6.25,3,98,4,0,24.5,0.0,Girls,Lahore Cantt
+LHR-0395,"Govt. Maqbool-E-Aam Boys High School, G.O.R-I, Lahore",2020,70.0,30.0,10,32.960893854748605,0,61.42666666666667,12.86,3,61,4,0,15.2,0.0,Boys,Lahore City
+LHR-0397,"Govt. Muslim High School, , Baghbanpura, Lahore",2020,67.19,16.8,256,25.139664804469277,1,70.58,-6.780000000000001,2,1115,26,0,42.9,0.0,Boys,Lahore Cantt
+LHR-0398,"Govt. Chishtia High School, , Islampura, Lahore",2020,73.27,33.66,101,42.45810055865922,0,78.125,-9.710000000000008,2,475,11,2,43.2,15.4,Boys,Lahore City
+LHR-0399,"Govt. Christian High School, Rang Mahal Lahore",2020,77.42,9.68,31,54.329608938547494,0,68.975,16.89,2,169,4,1,42.2,20.0,Boys,Lahore City
+LHR-0400,"Govt. Central Model School, No.2, For Boys Rattigan Road, Lahore",2020,77.33,25.87,375,53.351955307262564,0,75.815,3.030000000000001,2,1206,34,1,35.5,2.9,Boys,Lahore City
+LHR-0401,"Govt. Boys High School, 531-A Gulshan-E-Ravi Lahore",2020,67.74,17.74,62,27.23463687150838,0,71.37,-7.260000000000005,2,224,6,1,37.3,14.3,Boys,Lahore Cantt
+LHR-0402,"Govt. Madrasa-Tul-Binat High School, No.2, Kachupura, Lahore",2020,92.38,35.24,105,94.97206703910615,0,92.15,0.45999999999999375,2,364,10,0,36.4,0.0,Girls,Lahore Cantt
+LHR-0403,"Govt.New Asifa Model Girls H/School, Said Mitha Bazar, Lahore",2020,76.71,21.92,73,52.6536312849162,0,81.75,-10.080000000000013,2,303,7,0,43.3,0.0,Girls,Lahore City
+LHR-0404,"Govt. Girls High School, (Machis Factory) Islampura Shahdara, Lahore",2020,78.21,34.19,234,56.14525139664804,0,80.035,-3.6500000000000057,2,926,30,5,30.9,14.3,Girls,Lahore City
+LHR-0405,"Govt. Girls High School, (2Nd Shift), (2Nd Shift), Town Ship, Lahore",2020,86.96,50.0,138,84.63687150837988,0,85.87,2.1799999999999926,2,712,19,1,37.5,5.0,Girls,Lahore City
+LHR-0406,"City Distt. Govt. Girls High School, , Shahdara, Lahore",2020,78.8,33.8,500,57.821229050279335,0,81.25999999999999,-4.920000000000002,2,2183,73,0,29.9,0.0,Girls,Lahore City
+LHR-0407,"City Distt. Govt. Girls High School, , Jinnah Park Dodi Per Sultan Pura, Lahore",2020,79.04,23.35,167,58.659217877094974,0,79.265,-0.44999999999998863,2,634,19,1,33.4,5.0,Girls,Lahore Cantt
+LHR-0408,"Govt.Girls High School, Rehman Road Nabi Park, Lahore",2020,90.91,40.26,154,93.57541899441341,0,93.16499999999999,-4.510000000000005,2,505,13,1,38.8,7.1,Girls,Lahore City
+LHR-0409,"City Distt. Govt. Junior Model Girls High School, Mustafabad, Lahore",2020,72.22,0.0,18,39.80446927374302,0,73.61,-2.780000000000001,2,64,4,0,16.0,0.0,Girls,Lahore Cantt
+LHR-0410,"Govt. Junior Model Girls High School, Samanabad, Lahore",2020,80.0,16.67,30,61.452513966480446,0,90.0,-20.0,2,143,6,2,23.8,25.0,Girls,Lahore City
+LHR-0411,"Govt. Girls High School, Chachowali Lahore Cantt",2020,82.26,20.97,62,68.15642458100558,0,87.285,-10.049999999999997,2,325,15,6,21.7,28.6,Girls,Lahore Cantt
+LHR-0412,"Govt. High School For Boys, Chung Khurd Defence Road, Lahore Cantt",2020,58.18,12.73,55,12.011173184357542,1,58.18,0.0,1,270,12,1,22.5,7.7,Boys,Lahore Cantt
+LHR-0413,"Government Islamia High School, Bhatti Gate Lahore",2020,92.86,44.64,56,95.25139664804469,0,92.86,0.0,1,195,6,0,32.5,0.0,Boys,Lahore City
+LHR-0414,"Govt. Madrassa Tul Banat Girls High School, 15-Lake Road, Lahore Lahore",2020,86.36,35.06,154,82.12290502793296,0,86.36,0.0,1,543,13,4,41.8,23.5,Girls,Lahore City
+LHR-0415,"Govt. Comprehensive High School For Girls, Wahdat Road, Lahore. Lahore",2020,90.27,45.88,473,91.62011173184358,0,90.27,0.0,1,2050,61,1,33.6,1.6,Girls,Lahore Cantt
+LHR-0416,"Govt. Madrasa Tul Binat Muhammad Bakhsh H/S, Asturallia Building, Lahore",2020,90.91,36.36,11,93.57541899441341,0,90.91,0.0,1,67,4,1,16.8,20.0,Girls,Lahore City
+LHR-0417,"Govt. Sunrise Institute For The Blind, Ravi Road Lahore",2020,100.0,0.0,8,99.30167597765363,0,100.0,0.0,1,38,4,0,9.5,0.0,Co-education,Lahore City
+LHR-0418,"Govt. Girls High School, Ladheykey Niwen, Lahore",2020,90.0,0.0,10,90.64245810055866,0,90.0,0.0,1,55,4,1,13.8,20.0,Girls,Lahore City
